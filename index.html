@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI in the scientific field</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=STIX+Two+Text:ital,wght@0,400;0,500;1,400&display=swap" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="book hero">
+      <div class="left-page">
+        <h1>What is the impact of artificial intelligence in the scientific field?</h1>
+        <div class="contents">
+          <h3>Contents:</h3>
+          <ol>
+            <li><a href="#part1">Neural networks</a></li>
+            <li><a href="#part2">How AI reads a ton of information in seconds</a></li>
+            <li><a href="#part3">How it shows the output to us</a></li>
+            <li><a href="#part4">How it's already being used in the scientific field</a></li>
+          </ol>
+        </div>
+      </div>
+      <div class="right-page">
+        <p class="quote">
+          “All my life I've been really passionate about artificial
+          intelligence, and I still remember the day in November 2022 I
+          first ever used ChatGPT. It was so stunning that I was able to do my homework.
+          But later in my high school career, I took on some research projects,
+          and I've seen the capabilities of AI in the scientific field by
+          exploring the literature gaps. It was insanely good, because the
+          knowledge is already living online, and AI is able to utilize it so it
+          could find those insane research gaps. I found that really
+          fascinating, and I'm gonna explain that in the website below.”
+        </p>
+      </div>
+    </section>
+
+    <section class="book" id="part1">
+      <div class="left-page">
+        <h2>Part 1: Neural networks</h2>
+        <p>
+          A neural network, in my point of view, is basically a computer system
+          that is loosely inspired by the human brain and how neurons work. It
+          learns, and the more it gets exposed to something, the more it
+          recognizes the patterns. It does this by looking at lots of examples
+          or lots of data, rather than following a strict method or some
+          pre-written rules.
+        </p>
+        <p>
+          The difference between small, medium and deep neural networks comes
+          down to the number of hidden layers behind it, and how finely they can
+          break down a problem, from tiny pieces into a big, large picture for
+          the user to understand.
+        </p>
+        <span class="page-number">2</span>
+      </div>
+      <div class="right-page">
+        <div class="btn-group">
+          <button id="btn-small" onclick="setNetwork('small')">Small</button>
+          <button id="btn-medium" class="active" onclick="setNetwork('medium')">Medium</button>
+          <button id="btn-deep" onclick="setNetwork('deep')">Deep</button>
+        </div>
+        <canvas id="networkCanvas" width="1080" height="680" onclick="clickSquare(event)"></canvas>
+        <div class="btn-group">
+          <span class="label">Click the squares, or draw</span>
+          <button onclick="drawShape('X')">X</button>
+          <button onclick="drawShape('O')">O</button>
+          <button onclick="drawShape('+')">+</button>
+          <button onclick="drawShape('clear')">Clear</button>
+        </div>
+        <span class="page-number">3</span>
+      </div>
+    </section>
+
+    <section class="book" id="part2">
+      <div class="left-page">
+        <h2>Part 2: How AI reads a ton of information in seconds</h2>
+        <p>
+          AI gets this information from pretty much massive collections of data
+          that's already created by humans. For decades, humans have been
+          publishing research papers, writing articles, and using the internet
+          to log pretty much all data. This includes books, websites, research
+          papers, multimedia, etc. AI uses all this vast amount of data,
+          gathered through web scraping, to get its information from.
+        </p>
+        <p>
+          It's so fast because of something called hardware compute capacity.
+          There's something called a GPU, which is a specialized computer chip,
+          and NVIDIA is a really recognizable name for them. It uses parallel
+          math, so it pretty much processes all the words in a passage
+          simultaneously rather than sequentially. It's kind of like reading
+          multiple books at one time, rather than a few words at a time like a
+          human.
+        </p>
+        <span class="page-number">4</span>
+      </div>
+      <div class="right-page">
+        <div class="reader-head">
+          <span>You</span>
+          <span id="youCount">0 words</span>
+        </div>
+        <div class="words" id="words"></div>
+        <div class="reader-head">
+          <span>AI</span>
+          <span id="aiCount">0 pages</span>
+        </div>
+        <span class="label">Books</span>
+        <div class="shelf" id="books"></div>
+        <span class="label">Websites</span>
+        <div class="shelf" id="websites"></div>
+        <span class="label">Papers</span>
+        <div class="shelf" id="papers"></div>
+        <div class="btn-group">
+          <button id="readBtn" onclick="startReading()">Start reading</button>
+        </div>
+        <span class="page-number">5</span>
+      </div>
+    </section>
+
+    <section class="book" id="part3">
+      <div class="left-page">
+        <h2>Part 3: How it shows the output to us</h2>
+        <p>
+          So how do the papers go in? A deep neural network reads thousands of
+          studies all at once. That's the input. Then when solid lines appear,
+          it found the connections. Like if you say water quality, you just move
+          down to satellite imagery, the environment, etc., so it draws solid
+          connections between them. Dotted lines reveal the gaps. It's pretty
+          much like a knowledge map.
+        </p>
+        <p>
+          Now look at the example. Raynaud's is a condition where cold
+          temperatures or stress cause the small blood vessels in a person's
+          fingers and toes to suddenly spasm and narrow. This temporarily cuts
+          off blood flow, making the skin turn white or blue and feel numb.
+        </p>
+        <p>
+          An information scientist named Swanson proved that these dotted line
+          research gaps really exist, before modern AI could even do it
+          automatically. Then in 1989, a small study tested the fish oil idea.
+        </p>
+        <span class="page-number">6</span>
+      </div>
+      <div class="right-page">
+        <svg viewBox="0 0 540 280">
+          <g id="link01" class="link"><line class="glow" x1="70" y1="140" x2="270" y2="44" /><line class="wire" x1="70" y1="140" x2="270" y2="44" /></g>
+          <g id="link02" class="link"><line class="glow" x1="70" y1="140" x2="270" y2="236" /><line class="wire" x1="70" y1="140" x2="270" y2="236" /></g>
+          <g id="link03" class="link"><line class="glow" x1="70" y1="140" x2="470" y2="140" /><line class="wire" x1="70" y1="140" x2="470" y2="140" /></g>
+          <g id="link12" class="link"><line class="glow" x1="270" y1="44" x2="270" y2="236" /><line class="wire" x1="270" y1="44" x2="270" y2="236" /></g>
+          <g id="link13" class="link"><line class="glow" x1="270" y1="44" x2="470" y2="140" /><line class="wire" x1="270" y1="44" x2="470" y2="140" /></g>
+          <g id="link23" class="link"><line class="glow" x1="270" y1="236" x2="470" y2="140" /><line class="wire" x1="270" y1="236" x2="470" y2="140" /></g>
+
+          <g id="idea0" class="idea">
+            <rect x="2" y="115" width="136" height="50" rx="4" />
+            <text x="70" y="146">Fish oil</text>
+          </g>
+          <g id="idea1" class="idea">
+            <rect x="202" y="19" width="136" height="50" rx="4" />
+            <text x="270" y="41">Blood viscosity</text>
+            <text x="270" y="59" class="tiny">how thick blood is</text>
+          </g>
+          <g id="idea2" class="idea">
+            <rect x="202" y="211" width="136" height="50" rx="4" />
+            <text x="270" y="233">Platelets</text>
+            <text x="270" y="251" class="tiny">cells that clot blood</text>
+          </g>
+          <g id="idea3" class="idea">
+            <rect x="402" y="115" width="136" height="50" rx="4" />
+            <text x="470" y="137">Raynaud's</text>
+            <text x="470" y="155" class="tiny">fingers go cold</text>
+          </g>
+        </svg>
+
+        <p class="label" id="gapText" aria-live="polite">Click the papers to read them</p>
+        <a class="label" id="studyLink" href="https://doi.org/10.1016/0002-9343(89)90261-1" target="_blank" rel="noopener">See the 1989 study</a>
+
+        <div class="titles">
+          <button id="paper0" onclick="readPaper(0)">Beneficial effect of fish oil on blood viscosity in peripheral vascular disease (1984)</button>
+          <button id="paper1" onclick="readPaper(1)">Effect of fish oil on platelet kinetics in patients with ischaemic heart disease (1982)</button>
+          <button id="paper2" onclick="readPaper(2)">Effect of oral administration of highly purified eicosapentaenoic acid on platelet function, blood viscosity and red cell deformability in healthy human subjects (1983)</button>
+          <button id="paper3" onclick="readPaper(3)">Blood viscosity, plasma proteins, and Raynaud syndrome (1975)</button>
+          <button id="paper4" onclick="readPaper(4)">Assessment of platelet function in patients with Raynaud's syndrome (1984)</button>
+          <button id="paper5" onclick="readPaper(5)">Blood viscosity, Raynaud's phenomenon and the effect of fibrinolytic enhancement (1981)</button>
+        </div>
+        <span class="page-number">7</span>
+      </div>
+    </section>
+
+    <section class="book" id="part4">
+      <div class="left-page">
+        <h2>Part 4: How it's already being used in the scientific field</h2>
+        <p>
+          There are research papers out there that show how AI is already being
+          used in the scientific field, like finding new materials by reading
+          old papers, finding a new antibiotic, and predicting protein shapes.
+          Here are some examples.
+        </p>
+        <span class="page-number">8</span>
+      </div>
+      <div class="right-page">
+        <div class="paper-icons">
+          <a class="paper-icon" href="https://doi.org/10.1038/s41586-019-1335-8" target="_blank" rel="noopener">
+            <p>Unsupervised word embeddings capture latent knowledge from materials science literature</p>
+            <span>Tshitoyan et al., Nature, 2019</span>
+            <b>Read paper</b>
+          </a>
+          <a class="paper-icon" href="https://doi.org/10.1016/j.cell.2020.01.021" target="_blank" rel="noopener">
+            <p>A Deep Learning Approach to Antibiotic Discovery</p>
+            <span>Stokes et al., Cell, 2020</span>
+            <b>Read paper</b>
+          </a>
+          <a class="paper-icon" href="https://doi.org/10.1038/s41586-021-03819-2" target="_blank" rel="noopener">
+            <p>Highly accurate protein structure prediction with AlphaFold</p>
+            <span>Jumper et al., Nature, 2021</span>
+            <b>Read paper</b>
+          </a>
+        </div>
+        <span class="page-number">9</span>
+      </div>
+    </section>
+
+    <section class="end">
+      <a href="research.html">My notes and resources</a>
+      <p>Created for the Hack Club Explorables Challenge.</p>
+      <p>Concept by Karthikeya.</p>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
